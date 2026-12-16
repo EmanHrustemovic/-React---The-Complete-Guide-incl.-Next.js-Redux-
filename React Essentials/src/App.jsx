@@ -1,4 +1,5 @@
 import reactImg from './assets/react-core-concepts.png';
+import componentsImg from './assets/components.png';
 
 const reactDescriptions = ['Fundamentals','Crucial','Core'];
 
@@ -24,12 +25,32 @@ function Header(){
 }
 
 
+function CoreConcept() {
+  return (
+    <li>
+      <img src="" alt="" />
+      <h3>TITLE</h3>
+      <p>DESCRIPTION</p>
+    </li>
+
+  );
+
+}
+
 function App() {
   return (
     <div>
       <Header></Header>
       <main>
-        <h2>Time to get started!</h2>
+        <section id='core-concepts'>
+          <h2>Time to get started!</h2>
+          <ul>
+            <CoreConcept 
+            title ="Components"
+            description ={componentsImg}/>
+            <CoreConcept/>
+          </ul>
+        </section>
       </main>
     </div>
   );
