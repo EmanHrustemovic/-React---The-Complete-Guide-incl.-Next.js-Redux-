@@ -1,3 +1,6 @@
+import reactImg from './assets/react-core-concepts.png';
+
+
 const reactDescriptions = ['Fundamentals','Crucial','Core'];
 
 function getRandomInt(max){
