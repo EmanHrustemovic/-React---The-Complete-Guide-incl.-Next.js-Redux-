@@ -25,12 +25,12 @@ function Header(){
 }
 
 
-function CoreConcept() {
+function CoreConcept(props) {
   return (
     <li>
-      <img src="" alt="" />
-      <h3>TITLE</h3>
-      <p>DESCRIPTION</p>
+      <img src={props.image} alt={props.title} />
+      <h3>{props.title}</h3>
+      <p>{props.description}</p>
     </li>
 
   );
@@ -42,13 +42,17 @@ function App() {
     <div>
       <Header></Header>
       <main>
-        <section id='core-concepts'>
-          <h2>Time to get started!</h2>
+        <section id="core-concepts">
+          <h2>Core Concepts</h2>
           <ul>
             <CoreConcept 
             title ="Components"
-            description ={componentsImg}/>
-            <CoreConcept/>
+            description ="The core UI building block."
+            image = {componentsImg}/>
+            <CoreConcept
+            title ="Props"
+            description =""
+            image = {componentsImg}/>
           </ul>
         </section>
       </main>
