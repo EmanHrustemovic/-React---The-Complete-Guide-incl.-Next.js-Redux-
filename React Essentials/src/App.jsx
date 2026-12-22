@@ -20,6 +20,7 @@ function App() {
             <CoreConcept {...CORE_CONCEPTS[3]}/>
           </ul>
         </section>
+        <section></section>
       </main>
     </div>
   );
