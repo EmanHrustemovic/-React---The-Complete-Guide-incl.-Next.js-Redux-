@@ -6,7 +6,7 @@ import TabButton from './components/TabButton.jsx';
 
 function App() {
 
-  function handleSelect(){
+  function handleSelect(selectedButton){
     console.log("Hello world - selected");
   }
 
