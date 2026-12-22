@@ -28,8 +28,6 @@ function App() {
             <TabButton>JSX</TabButton>
             <TabButton>Props</TabButton>
             <TabButton>State</TabButton>
-
-          
           </menu>
         </section>
       </main>
