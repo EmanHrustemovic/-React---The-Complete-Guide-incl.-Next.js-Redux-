@@ -5,6 +5,13 @@ import TabButton from './components/TabButton.jsx';
 
 
 function App() {
+
+  function handleSelect(){
+    console.log("Hello world!");
+  }
+
+
+
   return (
     <div>
       <Header></Header>
@@ -24,7 +31,7 @@ function App() {
         <section id='examples'>
           <h2>Examples</h2>
           <menu>
-            <TabButton>Components</TabButton>
+            <TabButton onSelect={handleSelect}>Components</TabButton>
             <TabButton>JSX</TabButton>
             <TabButton>Props</TabButton>
             <TabButton>State</TabButton>
